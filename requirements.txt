@@ -1,0 +1,8 @@
+# Provisional; replace with validated pins after Colab smoke test.
+torch
+transformers
+accelerate
+bitsandbytes
+datasets
+pandas
+matplotlib
