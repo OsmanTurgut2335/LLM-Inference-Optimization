@@ -26,3 +26,14 @@ Scale batch sizes 1, 2, 4, 8, 16 and prompt lengths 128, 256, 512. Use greedy de
 Open the Phase 2 notebook in Colab once available, select a T4 GPU and run the setup and smoke tests. Save the environment and model revision before the main benchmark. The dependency list is provisional until validated in Colab; the final versions will be pinned from the successful run.
 
 No experimental results have been collected yet.
+
+## Benchmark folders
+
+- `benchmarks/02_setup/` — setup and smoke checks
+- `benchmarks/03_fp16_baseline/run_01/` — FP16, batch 1
+- `benchmarks/04_int8_quantisation/run_01/` — INT8, batch 1
+- `benchmarks/05_fp16_batching/` — FP16, batch 4 (planned output)
+- `benchmarks/06_int8_batching/` — INT8, batch 4 (planned output)
+- `benchmarks/07_scaling/` — scaling (planned output)
+
+New experiments use numbered runs; timestamps remain in metadata. Original run identifiers in historical result notes refer to the same preserved data.

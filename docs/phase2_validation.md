@@ -4,4 +4,4 @@ Successful Colab run on Tesla T4 (15360 MiB reported by nvidia-smi). Both precis
 
 Drive artifacts inspected: 96 unique synthetic inputs, 32 each at lengths 128, 256, 512; every input length verified. ARC-Easy quality sample has 100 unique four-choice examples; label counts A=22 B=25 C=28 D=25. Synthetic inputs control length but do not represent natural language requests. Quality set must remain held out.
 
-Environment and model revision recorded in benchmarks/setup. Main benchmarking still pending. The pinned package versions describe the observed environment; a fresh installation has not yet been tested. Full workloads and GPU log remain in Drive benchmarks/setup.
+Environment and model revision recorded in benchmarks/02_setup. Main benchmarking still pending. The pinned package versions describe the observed environment; a fresh installation has not yet been tested. Full workloads and GPU log remain in Drive benchmarks/02_setup.
