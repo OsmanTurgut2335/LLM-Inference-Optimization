@@ -1,0 +1,14 @@
+[
+  {
+    "precision": "fp16",
+    "answer": "2 + 2 equals 4.",
+    "allocated_bytes": 996618752,
+    "int8_loaded": false
+  },
+  {
+    "precision": "int8",
+    "answer": "2 + 2 equals 4.",
+    "allocated_bytes": 640137728,
+    "int8_loaded": true
+  }
+]
