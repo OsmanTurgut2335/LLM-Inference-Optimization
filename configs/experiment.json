@@ -1,0 +1,28 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "hardware": "NVIDIA T4",
+  "precision": [
+    "fp16",
+    "int8"
+  ],
+  "batch_sizes": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "prompt_lengths": [
+    128,
+    256,
+    512
+  ],
+  "prompts_per_length": 32,
+  "new_tokens": 64,
+  "warmup": 3,
+  "repeats": 5,
+  "seed": 42,
+  "quality_examples": 100,
+  "use_cache": true,
+  "do_sample": false
+}
