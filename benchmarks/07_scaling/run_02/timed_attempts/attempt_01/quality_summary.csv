@@ -1,0 +1,11 @@
+precision,n,correct,accuracy,batch_size,method,last_batch_size
+fp16,100,59,0.59,1,restricted next-token A-D scoring,1
+fp16,100,59,0.59,2,restricted next-token A-D scoring,2
+fp16,100,60,0.6,4,restricted next-token A-D scoring,4
+fp16,100,59,0.59,8,restricted next-token A-D scoring,4
+fp16,100,59,0.59,16,restricted next-token A-D scoring,4
+int8,100,58,0.58,1,restricted next-token A-D scoring,1
+int8,100,58,0.58,2,restricted next-token A-D scoring,2
+int8,100,56,0.56,4,restricted next-token A-D scoring,4
+int8,100,58,0.58,8,restricted next-token A-D scoring,4
+int8,100,59,0.59,16,restricted next-token A-D scoring,4
