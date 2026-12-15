@@ -1,0 +1,7 @@
+# Phase 12 – Phase 10 timing audit and extension figures
+
+All 18 original Phase 10 raw CSV files were read from Drive. 1260 batch measurements, 630 matched pairs, 2880 request/repeat evaluations across both modes and precisions. Each condition has 80/20/5 pairs for B1/B4/B16. Configuration, input memberships, pair uniqueness, logits shape/dtype/bytes verified. Recomputed 360 summary rows (n, median, min, max, Q1, Q3, P95) and 180 ratio rows (n, median selective/full, Q1, Q3), totaling 3240 numeric comparisons; zero mismatches at relative tolerance 1e-8 (absolute floor 1e-8). Timed inference sum about 103 minutes, excluding other overhead. Raw data remains on Drive. Correctness subset previously checked via aggregate; individual correctness JSON files were not re-audited here.
+
+Figures 09_selective_logits and 10_answer_position_accuracy saved in PNG and SVG on Drive figures folder. Figure 09 plots 100*(1 - paired ratio median) with TTFT quartile interval reversed appropriately. Negative values mean slowdown. Figure 10 compares accuracy at each correct option position, same 100 questions each. No independent-sample or significance claims. Local rendering used retrieved source values; the CSV-driven generator analysis/generate_extension_figures.py is committed but was not executed directly here. Figure numbers are working filenames, not final report numbering.
+
+Drive figures: https://drive.google.com/drive/folders/1wXQz2wJWwQKv-P6GrbKOOmR3M4USv1wx
