@@ -104,7 +104,7 @@ def figure(buf,caption,maxh=155):
 
 # Page 1
 p('Hardware-Aware LLM Inference Optimization','title')
-p('YZM 513 Project 2 | Track B: Optimising Inference<br/>Osman Eren Turğut | Istanbul Medeniyet University | Fall 2026','meta')
+p('YZM 513 Project 2 | Track B: Optimising Inference<br/>Osman Eren Turğut | Fall 2026','meta')
 h('1. Introduction')
 p('A language model can produce the same answer at very different inference costs depending on numerical precision, batch size and the tensors materialised during execution. On a fixed GPU, the relevant objective is not simply to maximise a benchmark score: it is to balance response time, aggregate capacity, memory use and answer quality. In particular, reducing model-weight precision may lower memory requirements without improving speed if additional processing outweighs the gains.')
 p('<b>Research question.</b> How do INT8 weight quantization and static batching affect inference latency, throughput, GPU memory usage and answer accuracy of Qwen2.5-0.5B-Instruct on a Colab NVIDIA T4? We benchmark these interventions individually and jointly, then examine scaling, profile operator activity and test a complementary selective-logits optimisation. The primary comparison is the completed same-session scaling experiment, rather than a mixture of separate Colab runs.')
