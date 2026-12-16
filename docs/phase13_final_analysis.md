@@ -3,7 +3,7 @@
 ## Scope and evidence selection
 Research question (README): How do INT8 weight quantization and static batching affect latency, throughput, GPU memory and answer accuracy of Qwen2.5-0.5B-Instruct on a Colab NVIDIA T4?
 
-Use completed Phase 7 run_02/attempt_01 as the primary comparison, not pooled results from separate Phase 3–6 sessions. All 30 timed conditions complete; 930 batch rows, 2400 request evaluations, no OOM. Phase 7 summary/status counts were checked, not every raw row independently audited. Same model, GPU session, greedy decoding, KV cache, synthetic prompt lengths 128/256/512 and 64 generated tokens. Phase 9 profiles and Phase 10–11 extensions are separate supporting experiments. Phase 12 audited Phase 10 raw timing, not the entire project's raw data.
+Use completed Phase 7 run_02/attempt_01 as the primary comparison, not pooled results from separate Phase 3–6 sessions. All 30 timed conditions complete; 930 batch rows, 2400 request evaluations, no OOM. The Phase 8 development log records a subsequent audit of all 930 timing rows, 2,400 request/repeat memberships and 1,000 quality predictions. The original Phase 7 results note described the earlier summary-only check. These raw files were not re-audited during final report assembly. Same model, GPU session, greedy decoding, KV cache, synthetic prompt lengths 128/256/512 and 64 generated tokens. Phase 9 profiles and Phase 10–11 extensions are separate supporting experiments. Phase 12 audited Phase 10 raw timing, not the entire project's raw data.
 
 ## Final comparison — original 2 × 2 conditions
 Matched 256-input-token setting; median values except P95 and accuracy. Accuracy separately assessed via restricted next-token scoring on the same 100 ARC-Easy questions (not generated answer quality).
@@ -78,4 +78,4 @@ For interactive service prioritize low-batch FP16 based on measured TTFT/latency
 - [Phase 11 position sensitivity](phase11_position_bias_results.md)
 - [Phase 12 audit](phase12_audit_and_extension_figures.md)
 
-No additional GPU experiments were run for this analysis. Results are based on archived evidence; the README and general development log can be updated separately.
+No additional GPU experiments were run for this analysis. Results are based on archived evidence; the Phase 14 README, development log and report generator document the final handoff.
